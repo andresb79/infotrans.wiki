@@ -25,17 +25,17 @@ w\:* {behavior:url(#default#VML);}
   <o:Author>Radhika</o:Author>
   <o:LastAuthor>Andrés B. Castañeda P.</o:LastAuthor>
   <o:Revision>2</o:Revision>
-  <o:TotalTime>26</o:TotalTime>
+  <o:TotalTime>0</o:TotalTime>
   <o:LastPrinted>2015-06-05T02:01:00Z</o:LastPrinted>
-  <o:Created>2015-06-05T02:14:00Z</o:Created>
-  <o:LastSaved>2015-06-05T02:14:00Z</o:LastSaved>
+  <o:Created>2015-06-05T02:39:00Z</o:Created>
+  <o:LastSaved>2015-06-05T02:39:00Z</o:LastSaved>
   <o:Pages>1</o:Pages>
-  <o:Words>4678</o:Words>
-  <o:Characters>25731</o:Characters>
+  <o:Words>4580</o:Words>
+  <o:Characters>25196</o:Characters>
   <o:Company>abc</o:Company>
-  <o:Lines>214</o:Lines>
-  <o:Paragraphs>60</o:Paragraphs>
-  <o:CharactersWithSpaces>30349</o:CharactersWithSpaces>
+  <o:Lines>209</o:Lines>
+  <o:Paragraphs>59</o:Paragraphs>
+  <o:CharactersWithSpaces>29717</o:CharactersWithSpaces>
   <o:Version>15.00</o:Version>
  </o:DocumentProperties>
 </xml><![endif]-->
@@ -5344,9 +5344,9 @@ ES-CO;mso-no-proof:yes'><!--[if gte vml 1]><v:shapetype id="_x0000_t75"
  <o:lock v:ext="edit" aspectratio="t"/>
 </v:shapetype><v:shape id="Imagen_x0020_49" o:spid="_x0000_i1047" type="#_x0000_t75"
  style='width:484.5pt;height:253.5pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="https://drive.google.com/open?id=0B4ubq9YW0SFldUt3OWNQRHVzTDg&authuser=0" o:title=""/>
+ <v:imagedata src="DocumentoArquitectura_archivos/image002.png" o:title=""/>
 </v:shape><![endif]--><![if !vml]><img width=646 height=338
-src="https://drive.google.com/open?id=0B4ubq9YW0SFld2xhel9lNWlpX2c&authuser=0" v:shapes="Imagen_x0020_49"><![endif]></span><span
+src="DocumentoArquitectura_archivos/image003.jpg" v:shapes="Imagen_x0020_49"><![endif]></span><span
 style='font-size:10.0pt;line-height:115%;font-family:"Arial","sans-serif";
 color:#2A2A2A;mso-ansi-language:ES-CO'><o:p></o:p></span></p>
 
@@ -5662,75 +5662,24 @@ caso(Se accede desde celulares con Android y desde una aplicación web). <o:p></
 lang=ES style='mso-bidi-font-size:12.0pt;line-height:115%;font-family:"Arial","sans-serif";
 mso-fareast-font-family:"MS Mincho";letter-spacing:-.25pt;mso-ansi-language:
 ES;mso-fareast-language:JA'><span style='mso-spacerun:yes'> </span>El
-modelo–vista–controlador (MVC) es un patrón de </span><span lang=EN-US><a
-href="http://es.wikipedia.org/wiki/Arquitectura_de_software"
-title="Arquitectura de software"><span lang=ES style='mso-bidi-font-size:12.0pt;
-line-height:115%;font-family:"Arial","sans-serif";mso-fareast-font-family:"MS Mincho";
-color:windowtext;letter-spacing:-.25pt;mso-ansi-language:ES;mso-fareast-language:
-JA;text-decoration:none;text-underline:none'>arquitectura de software</span></a></span><span
-lang=ES style='mso-bidi-font-size:12.0pt;line-height:115%;font-family:"Arial","sans-serif";
-mso-fareast-font-family:"MS Mincho";letter-spacing:-.25pt;mso-ansi-language:
-ES;mso-fareast-language:JA'> que separa los </span><span lang=EN-US><a
-href="http://es.wikipedia.org/wiki/Datos" title=Datos><span lang=ES
-style='mso-bidi-font-size:12.0pt;line-height:115%;font-family:"Arial","sans-serif";
-mso-fareast-font-family:"MS Mincho";color:windowtext;letter-spacing:-.25pt;
-mso-ansi-language:ES;mso-fareast-language:JA;text-decoration:none;text-underline:
-none'>datos</span></a></span><span lang=ES style='mso-bidi-font-size:12.0pt;
-line-height:115%;font-family:"Arial","sans-serif";mso-fareast-font-family:"MS Mincho";
-letter-spacing:-.25pt;mso-ansi-language:ES;mso-fareast-language:JA'> y la </span><span
-lang=EN-US><a href="http://es.wikipedia.org/wiki/L%C3%B3gica_de_negocio"
+modelo–vista–controlador (MVC) es un patrón de arquitectura de software que
+separa los datos y la </span><span lang=EN-US><a
+href="http://es.wikipedia.org/wiki/L%C3%B3gica_de_negocio"
 title="Lógica de negocio"><span lang=ES style='mso-bidi-font-size:12.0pt;
 line-height:115%;font-family:"Arial","sans-serif";mso-fareast-font-family:"MS Mincho";
 color:windowtext;letter-spacing:-.25pt;mso-ansi-language:ES;mso-fareast-language:
 JA;text-decoration:none;text-underline:none'>lógica de negocio</span></a></span><span
 lang=ES style='mso-bidi-font-size:12.0pt;line-height:115%;font-family:"Arial","sans-serif";
 mso-fareast-font-family:"MS Mincho";letter-spacing:-.25pt;mso-ansi-language:
-ES;mso-fareast-language:JA'> de una aplicación de la </span><span lang=EN-US><a
-href="http://es.wikipedia.org/wiki/Interfaz_de_usuario"
-title="Interfaz de usuario"><span lang=ES style='mso-bidi-font-size:12.0pt;
-line-height:115%;font-family:"Arial","sans-serif";mso-fareast-font-family:"MS Mincho";
-color:windowtext;letter-spacing:-.25pt;mso-ansi-language:ES;mso-fareast-language:
-JA;text-decoration:none;text-underline:none'>interfaz de usuario</span></a></span><span
-lang=ES style='mso-bidi-font-size:12.0pt;line-height:115%;font-family:"Arial","sans-serif";
-mso-fareast-font-family:"MS Mincho";letter-spacing:-.25pt;mso-ansi-language:
-ES;mso-fareast-language:JA'> y el módulo encargado de gestionar los eventos y
-las comunicaciones. Para ello MVC propone la construcción de tres </span><span
-lang=EN-US><a href="http://es.wikipedia.org/wiki/Componentes"
-title=Componentes><span lang=ES style='mso-bidi-font-size:12.0pt;line-height:
-115%;font-family:"Arial","sans-serif";mso-fareast-font-family:"MS Mincho";
-color:windowtext;letter-spacing:-.25pt;mso-ansi-language:ES;mso-fareast-language:
-JA;text-decoration:none;text-underline:none'>componentes</span></a></span><span
-lang=ES style='mso-bidi-font-size:12.0pt;line-height:115%;font-family:"Arial","sans-serif";
-mso-fareast-font-family:"MS Mincho";letter-spacing:-.25pt;mso-ansi-language:
-ES;mso-fareast-language:JA'> distintos que son el modelo, la vista y el
-controlador, es decir, por un lado define componentes para la representación de
-la información, y por otro lado para la interacción del usuario.<span
-style='mso-spacerun:yes'>  </span>Este patrón de </span><span lang=EN-US><a
-href="http://es.wikipedia.org/wiki/Arquitectura_de_software"
-title="Arquitectura de software"><span lang=ES style='mso-bidi-font-size:12.0pt;
-line-height:115%;font-family:"Arial","sans-serif";mso-fareast-font-family:"MS Mincho";
-color:windowtext;letter-spacing:-.25pt;mso-ansi-language:ES;mso-fareast-language:
-JA;text-decoration:none;text-underline:none'>arquitectura de software</span></a></span><span
-lang=ES style='mso-bidi-font-size:12.0pt;line-height:115%;font-family:"Arial","sans-serif";
-mso-fareast-font-family:"MS Mincho";letter-spacing:-.25pt;mso-ansi-language:
-ES;mso-fareast-language:JA'> se basa en las ideas de </span><span lang=EN-US><a
-href="http://es.wikipedia.org/wiki/Reutilizaci%C3%B3n_de_c%C3%B3digo"
-title="Reutilización de código"><span lang=ES style='mso-bidi-font-size:12.0pt;
-line-height:115%;font-family:"Arial","sans-serif";mso-fareast-font-family:"MS Mincho";
-color:windowtext;letter-spacing:-.25pt;mso-ansi-language:ES;mso-fareast-language:
-JA;text-decoration:none;text-underline:none'>reutilización de código</span></a></span><span
-lang=ES style='mso-bidi-font-size:12.0pt;line-height:115%;font-family:"Arial","sans-serif";
-mso-fareast-font-family:"MS Mincho";letter-spacing:-.25pt;mso-ansi-language:
-ES;mso-fareast-language:JA'> y la </span><span lang=EN-US><a
-href="http://en.wikipedia.org/wiki/Separation_of_concerns"
-title="en:Separation of concerns"><span lang=ES style='mso-bidi-font-size:12.0pt;
-line-height:115%;font-family:"Arial","sans-serif";mso-fareast-font-family:"MS Mincho";
-color:windowtext;letter-spacing:-.25pt;mso-ansi-language:ES;mso-fareast-language:
-JA;text-decoration:none;text-underline:none'>separación de conceptos</span></a></span><span
-lang=ES style='mso-bidi-font-size:12.0pt;line-height:115%;font-family:"Arial","sans-serif";
-mso-fareast-font-family:"MS Mincho";letter-spacing:-.25pt;mso-ansi-language:
-ES;mso-fareast-language:JA'>, características que buscan facilitar la tarea de
-desarrollo de aplicaciones y su posterior mantenimiento.<o:p></o:p></span></p>
+ES;mso-fareast-language:JA'> de una aplicación de la interfaz de usuario y el
+módulo encargado de gestionar los eventos y las comunicaciones. Para ello MVC
+propone la construcción de tres componentes distintos que son el modelo, la
+vista y el controlador, es decir, por un lado define componentes para la
+representación de la información, y por otro lado para la interacción del
+usuario.<span style='mso-spacerun:yes'>  </span>Este patrón de arquitectura de
+software se basa en las ideas de reutilización de código y la separación de
+conceptos, características que buscan facilitar la tarea de desarrollo de
+aplicaciones y su posterior mantenimiento.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph'><span
 lang=ES style='mso-ansi-language:ES;mso-fareast-language:JA'><o:p>&nbsp;</o:p></span></p>
